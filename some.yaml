@@ -1,0 +1,11 @@
+name: Suite
+configFailurePolicy: skip
+tests:
+  - name: Test
+  classes:
+    - com.some.AutomationTest
+    - com.some.FacebookTest
+    - com.some.FlipkartTest
+    - com.some.AmazonTest
+    - com.some.OrangeHrmTest
+
